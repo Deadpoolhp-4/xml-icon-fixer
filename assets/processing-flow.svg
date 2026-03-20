@@ -1,0 +1,80 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="108" y1="52" x2="1032" y2="706" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09101C"/>
+      <stop offset="1" stop-color="#121D32"/>
+    </linearGradient>
+    <linearGradient id="step" x1="152" y1="0" x2="293" y2="594" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13203A"/>
+      <stop offset="1" stop-color="#0C1526"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#56D364"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <text x="88" y="92" fill="#E8EEFC" font-size="42" font-weight="700" class="sans">Processing Pipeline</text>
+  <text x="88" y="126" fill="#9DB0DB" font-size="20" class="sans">From external URL detection to safe inline XML output.</text>
+
+  <g>
+    <rect x="88" y="188" width="194" height="378" rx="24" fill="url(#step)" stroke="#2B3A5D"/>
+    <text x="118" y="248" fill="#7EE787" font-size="16" class="mono">STEP 01</text>
+    <text x="118" y="286" fill="#E8EEFC" font-size="28" font-weight="700" class="sans">Read XML</text>
+    <text x="118" y="334" fill="#9DB0DB" font-size="18" class="sans">Input is validated before</text>
+    <text x="118" y="362" fill="#9DB0DB" font-size="18" class="sans">any mutation begins.</text>
+  </g>
+
+  <g>
+    <rect x="316" y="188" width="194" height="378" rx="24" fill="url(#step)" stroke="#2B3A5D"/>
+    <text x="346" y="248" fill="#7EE787" font-size="16" class="mono">STEP 02</text>
+    <text x="346" y="286" fill="#E8EEFC" font-size="28" font-weight="700" class="sans">Find Icons</text>
+    <text x="346" y="334" fill="#9DB0DB" font-size="18" class="sans">Supports escaped HTML,</text>
+    <text x="346" y="362" fill="#9DB0DB" font-size="18" class="sans">style attributes, and</text>
+    <text x="346" y="390" fill="#9DB0DB" font-size="18" class="sans">Iconify URL variants.</text>
+  </g>
+
+  <g>
+    <rect x="544" y="188" width="194" height="378" rx="24" fill="url(#step)" stroke="#2B3A5D"/>
+    <text x="574" y="248" fill="#7EE787" font-size="16" class="mono">STEP 03</text>
+    <text x="574" y="286" fill="#E8EEFC" font-size="28" font-weight="700" class="sans">Fetch SVG</text>
+    <text x="574" y="334" fill="#9DB0DB" font-size="18" class="sans">Rejects invalid or empty</text>
+    <text x="574" y="362" fill="#9DB0DB" font-size="18" class="sans">payloads before they</text>
+    <text x="574" y="390" fill="#9DB0DB" font-size="18" class="sans">reach your document.</text>
+  </g>
+
+  <g>
+    <rect x="772" y="188" width="194" height="378" rx="24" fill="url(#step)" stroke="#2B3A5D"/>
+    <text x="802" y="248" fill="#7EE787" font-size="16" class="mono">STEP 04</text>
+    <text x="802" y="286" fill="#E8EEFC" font-size="28" font-weight="700" class="sans">Inline Data</text>
+    <text x="802" y="334" fill="#9DB0DB" font-size="18" class="sans">SVG is percent-encoded</text>
+    <text x="802" y="362" fill="#9DB0DB" font-size="18" class="sans">and safely escaped for</text>
+    <text x="802" y="390" fill="#9DB0DB" font-size="18" class="sans">XML attribute usage.</text>
+  </g>
+
+  <g>
+    <rect x="1000" y="188" width="112" height="378" rx="24" fill="#0F182A" stroke="#2B3A5D"/>
+    <text x="1018" y="248" fill="#7EE787" font-size="16" class="mono">STEP 05</text>
+    <text x="1018" y="288" fill="#E8EEFC" font-size="24" font-weight="700" class="sans">Ship</text>
+    <text x="1018" y="336" fill="#9DB0DB" font-size="17" class="sans">Validated</text>
+    <text x="1018" y="362" fill="#9DB0DB" font-size="17" class="sans">fixed</text>
+    <text x="1018" y="388" fill="#9DB0DB" font-size="17" class="sans">output.</text>
+  </g>
+
+  <path d="M283 376H314" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M511 376H542" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M739 376H770" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M967 376H998" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite"/>
+  </path>
+</svg>

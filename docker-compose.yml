@@ -1,0 +1,13 @@
+services:
+  xml-icon-fixer:
+    image: xml-icon-fixer:latest
+    build: .
+    container_name: xml-icon-fixer
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data/uploads:/app/uploads
+      - ./data/outputs:/app/outputs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

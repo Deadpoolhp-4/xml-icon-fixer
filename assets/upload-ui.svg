@@ -1,0 +1,40 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="60" x2="1020" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09101C"/>
+      <stop offset="1" stop-color="#111C31"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="255" y1="178" x2="926" y2="562" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#56D364"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="680" rx="24" fill="#0B1220" stroke="#22304F"/>
+  <text x="86" y="104" fill="#E8EEFC" font-size="42" font-weight="700" class="sans">Upload Flow</text>
+  <text x="86" y="138" fill="#9DB0DB" font-size="20" class="sans">Drag, drop, process, and download fixed diagram files.</text>
+
+  <rect x="86" y="182" width="1028" height="108" rx="22" fill="#131D33" stroke="#2B3A5D"/>
+  <rect x="118" y="214" width="132" height="44" rx="22" fill="#7EE787"/>
+  <text x="155" y="242" fill="#05220C" font-size="18" font-weight="700" class="sans">Upload</text>
+  <rect x="266" y="214" width="142" height="44" rx="22" fill="#0A1323" stroke="#2B3A5D"/>
+  <text x="304" y="242" fill="#9DB0DB" font-size="18" class="sans">Paste XML</text>
+
+  <rect x="86" y="326" width="1028" height="236" rx="28" fill="#10192B" stroke="url(#glow)" stroke-width="2" stroke-dasharray="12 12">
+    <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="422" y="406" fill="#E8EEFC" font-size="34" font-weight="700" class="sans">Drag &amp; Drop XML or Draw.io files</text>
+  <text x="476" y="444" fill="#9DB0DB" font-size="20" class="sans">Multiple files supported</text>
+  <rect x="488" y="476" width="224" height="52" rx="26" fill="#7EE787"/>
+  <text x="544" y="509" fill="#05220C" font-size="20" font-weight="700" class="sans">Select Files</text>
+
+  <rect x="86" y="592" width="1028" height="18" rx="9" fill="#22304F"/>
+  <rect x="86" y="592" width="740" height="18" rx="9" fill="url(#glow)">
+    <animate attributeName="width" values="180;540;740;980" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="86" y="650" fill="#9DB0DB" font-size="18" class="mono">diagram.drawio  →  21 icons fixed  →  download ready</text>
+</svg>

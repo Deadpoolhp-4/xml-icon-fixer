@@ -1,0 +1,58 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="30" x2="1040" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08111F"/>
+      <stop offset="1" stop-color="#13203A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="178" y1="108" x2="934" y2="333" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3FB950"/>
+      <stop offset="1" stop-color="#56D364"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity="0.6">
+    <circle cx="930" cy="90" r="96" fill="#3FB950">
+      <animate attributeName="cx" values="930;970;930" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="220" cy="320" r="88" fill="#2563EB">
+      <animate attributeName="cx" values="220;180;220" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="320;290;320" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <rect x="52" y="48" width="1096" height="324" rx="24" fill="rgba(9,16,28,0.72)" stroke="rgba(157,176,219,0.18)"/>
+
+  <g opacity="0.92">
+    <rect x="92" y="100" width="340" height="190" rx="20" fill="#0B1322" stroke="#2B3A5D"/>
+    <text x="122" y="140" fill="#9DB0DB" font-size="18" class="mono">diagram.drawio</text>
+    <rect x="122" y="165" width="210" height="14" rx="7" fill="#22304F"/>
+    <rect x="122" y="190" width="170" height="14" rx="7" fill="#22304F"/>
+    <rect x="122" y="215" width="240" height="14" rx="7" fill="#22304F"/>
+    <rect x="122" y="248" width="188" height="24" rx="12" fill="#1F6F3F"/>
+    <text x="150" y="265" fill="#E8EEFC" font-size="14" class="sans">external Iconify URLs</text>
+    <path d="M455 196H650" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="-52" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <polygon points="650,196 626,181 626,211" fill="#56D364"/>
+    <rect x="690" y="100" width="418" height="190" rx="20" fill="#0B1322" stroke="#2B3A5D"/>
+    <text x="720" y="140" fill="#9DB0DB" font-size="18" class="mono">fixed.drawio</text>
+    <rect x="720" y="165" width="255" height="14" rx="7" fill="#22304F"/>
+    <rect x="720" y="190" width="210" height="14" rx="7" fill="#22304F"/>
+    <rect x="720" y="215" width="272" height="14" rx="7" fill="#22304F"/>
+    <rect x="720" y="248" width="244" height="24" rx="12" fill="#113A1D"/>
+    <text x="748" y="265" fill="#7EE787" font-size="14" class="sans">inline SVG data URIs embedded</text>
+  </g>
+
+  <text x="92" y="72" fill="#7EE787" font-size="16" letter-spacing="2" class="mono">PORTABLE. OFFLINE-SAFE. SANDBOX-READY.</text>
+  <text x="92" y="336" fill="#E8EEFC" font-size="54" font-weight="700" class="sans">XML Icon Fixer</text>
+  <text x="92" y="369" fill="#9DB0DB" font-size="24" class="sans">Convert external Iconify icons into self-contained inline SVG assets.</text>
+</svg>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>XML Icon Fixer ⚡</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>XML Icon Fixer 🚀</h1>
+
+  <div class="mode-switch">
+    <button onclick="switchMode('upload')">Upload</button>
+    <button onclick="switchMode('text')">Paste XML</button>
+  </div>
+
+  <!-- Upload -->
+  <div id="upload-mode">
+    <div id="drop-area">
+      <p>Drag & Drop XML or Draw.io files</p>
+      <input type="file" id="fileElem" multiple accept=".xml,.drawio">
+      <button id="select-files-btn" type="button">Select Files</button>
+    </div>
+  </div>
+
+  <!-- Paste -->
+  <div id="text-mode" style="display:none;">
+    <textarea id="xmlInput" placeholder="Paste XML here..."></textarea>
+    <button id="process-text-btn" type="button">Process XML</button>
+  </div>
+
+  <div id="file-list"></div>
+
+  <div class="progress-wrapper">
+    <div id="progress-bar"></div>
+  </div>
+
+  <div id="status"></div>
+  <div id="downloads"></div>
+  <div id="errors"></div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
